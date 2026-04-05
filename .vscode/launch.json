@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MApplication (Runtime Classpath)",
+            "request": "launch",
+            "mainClass": "magister.m.MApplication",
+            "classPaths": [
+                "$Runtime"
+            ],
+            "modulePaths": [
+                "$Auto"
+            ],
+            "env": {
+                "SPRING_PROFILES_ACTIVE": "dev",
+                "DB_HOST": "localhost",
+                "DB_PORT": "3306",
+                "DB_NAME": "bd_magister360",
+                "DB_USER": "root",
+                "DB_PASSWORD": "init"
+            }
+        }
+    ]
+}
